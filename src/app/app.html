@@ -1,16 +1,15 @@
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * The content below * * * * * * * * * * * -->
-<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * -->
-<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * Delete the template below * * * * * * * * * -->
-<!-- * * * * * * * to get started with your project! * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-
 <style>
   main {
     width: 100%;
-    min-height: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+  }
+
+  container {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -18,21 +17,31 @@
     box-sizing: inherit;
     position: relative;
   }
+
+  button {
+    margin: 0.5rem;
+    padding: 1rem;
+    font-size: 1rem;
+    border-radius: 0.3rem;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  button:hover {
+    background-color: #0b3a6d;
+  }
 </style>
 
 <main class="main">
-  <button (click)="onConcatMap()">Botón 1</button>
-  <button (click)="onMergeMap()">Botón 2</button>
-  <button (click)="onSwitchMap()">Botón 3</button>
-  <button (click)="onExhaustMap()">Botón 4</button>
+  <h1>Press and see the message in console</h1>
+  <div class="container">
+    <button (click)="onConcatMap()">Button 1. CONCAT</button>
+    <button (click)="onMergeMap()">Button 2. MERGE</button>
+    <button (click)="onSwitchMap()">Button 3. SWITCH</button>
+    <button (click)="onExhaustMap()">Button 4. EXHAUST</button>
+  </div>
 </main>
-
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * The content above * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * is only a placeholder * * * * * * * * * * * -->
-<!-- * * * * * * * * * * and can be replaced.  * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * End of Placeholder  * * * * * * * * * * * * -->
-<!-- * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * -->
 
 <router-outlet />
